@@ -124,7 +124,7 @@ Flexbox is a module and not a single property.
 * Neg numbers invalid
 
 **Flex-basis**
-* <length>
+* (length)
 * Auto
 * Content
 
